@@ -1,1 +1,1 @@
-f
+The Coda 4589 is a DOCSIS 3.1 cable modem router with 802.11ac WiFi, MoCa, and voice. It is produced by Hitron Technologies.
