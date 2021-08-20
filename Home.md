@@ -1,10 +1,10 @@
 Welcome to the TameUrTech wiki!
 
-##Hitron Modems
+## Hitron Modems
 
 Data:
-*[CGNM](https://github.com/FelixNloom/TameUrTech/wiki/Hiton-CGNM)
-*[CODA-4582](https://github.com/FelixNloom/TameUrTech/wiki/Hitron-Coda-4582)
+* [CGNM](https://github.com/FelixNloom/TameUrTech/wiki/Hiton-CGNM)
+* [CODA-4582](https://github.com/FelixNloom/TameUrTech/wiki/Hitron-Coda-4582)
 
 Telephony:
 
